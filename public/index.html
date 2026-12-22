@@ -274,7 +274,7 @@
 
   /* ---------- shelf: the rest of the cabinet ---------- */
   .shelf { padding-block: clamp(48px, 7vw, 76px); }
-  .shelf-grid { margin-top: 34px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .shelf-grid { margin-top: 34px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
   .shelf-card { background: var(--card); border: 1px solid var(--card-line); padding: 26px 24px; }
   .card-photo {
     display: block; width: calc(100% + 48px); height: 300px;
@@ -454,8 +454,8 @@
   .visit-head { text-align: center; max-width: 60ch; margin: 0 auto; }
   .visit-head h2 { font-size: clamp(1.9rem, 3.6vw, 2.5rem); color: var(--pine-ink); }
   .visit-head p { margin-top: 14px; color: var(--pine-ink-soft); font-size: 1.08rem; }
-  .visit-grid { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .visit-card { border: 1px solid rgba(251,244,228,0.3); padding: 28px 24px; text-align: center; }
+  .visit-grid { margin-top: 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .visit-card { border: 1px solid rgba(251,244,228,0.3); padding: 28px 14px; overflow-wrap: anywhere; text-align: center; }
   .visit-card svg { width: 30px; height: 30px; color: var(--gold); margin-bottom: 14px; }
   .visit-card .label { display: block; font-variant-caps: small-caps; letter-spacing: 0.06em; font-size: 0.95rem; color: var(--pine-ink-soft); margin-bottom: 6px; }
   .visit-card a, .visit-card span.value { font-weight: 600; text-decoration: none; font-size: 1.08rem; }
@@ -561,7 +561,7 @@
     <a class="nav-link small-caps" href="#pack">Meet the Pack</a>
     <a class="nav-link small-caps" href="#markets">Markets</a>
     <a class="nav-link small-caps" href="#visit">Visit &amp; Contact</a>
-    <a class="btn btn-gold" href="https://www.facebook.com/profile.php?id=61593690245499" target="_blank" rel="noopener">Message Us</a>
+    <a class="btn btn-gold" href="https://www.facebook.com/packandpotion" target="_blank" rel="noopener">Message Us</a>
   </nav>
 </header>
 
@@ -597,7 +597,7 @@
 
         <div class="hero-ctas">
           <a class="btn btn-gold" href="#shelf">See the Treats</a>
-          <a class="btn btn-outline-light" href="https://www.facebook.com/profile.php?id=61593690245499" target="_blank" rel="noopener">Message Us</a>
+          <a class="btn btn-outline-light" href="https://www.facebook.com/packandpotion" target="_blank" rel="noopener">Message Us</a>
         </div>
 
         <div class="hero-tags">
@@ -638,7 +638,7 @@
       <div class="pack-head">
         <p class="eyebrow"><svg class="eyebrow-icon" viewBox="0 0 44 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10h32" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M10 10c0-3 2-5 4-5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M17 10c0-3-2-5-4-5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M20 10c0 3 2 5 4 5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M27 10c0 3-2 5-4 5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><circle cx="38" cy="10" r="2.6" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="10" r="1" fill="currentColor"/></svg>Shop the Cabinet</p>
         <h2>Treats Arriving in the New Year</h2>
-        <p>Our home-baked dog treats launch in the new year, and online ordering opens then. Shipping will be $10 NZ-wide, with free delivery in Te Aroha and Hamilton. Follow us on Facebook to hear the moment they land.</p>
+        <p>Our home-baked dog treats launch in the new year, and online ordering opens then. Shipping will be $10 NZ-wide, with free delivery in Te Aroha and Hamilton. Follow us on Facebook or Instagram to hear the moment they land.</p>
       </div>
       <div class="pack-head treats-head">
         <p class="eyebrow"><svg class="eyebrow-icon" viewBox="0 0 44 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10h32" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M10 10c0-3 2-5 4-5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M17 10c0-3-2-5-4-5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M20 10c0 3 2 5 4 5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M27 10c0 3-2 5-4 5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><circle cx="38" cy="10" r="2.6" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="10" r="1" fill="currentColor"/></svg>Fresh From the Oven</p>
@@ -714,8 +714,8 @@
         <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
         <span class="corner corner-bl"></span><span class="corner corner-br"></span>
         <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 3 L14 9 L20 9 L15 13 L17 20 L12 16 L7 20 L9 13 L4 9 L10 9 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
-        <p>No market dates are confirmed just yet. We'll post them here and on Facebook as soon as they're locked in.</p>
-        <a class="btn btn-outline" href="https://www.facebook.com/profile.php?id=61593690245499" target="_blank" rel="noopener">Follow for Updates</a>
+        <p>No market dates are confirmed just yet. We'll post them here and on Facebook and Instagram as soon as they're locked in.</p>
+        <a class="btn btn-outline" href="https://www.facebook.com/packandpotion" target="_blank" rel="noopener">Follow for Updates</a>
       </div>
     </div>
     <img class="peek peek-r" src="images/peek-lylah.webp" width="240" alt="" aria-hidden="true">
@@ -832,7 +832,7 @@
       <div class="visit-head">
         <p class="eyebrow on-pine"><svg class="eyebrow-icon" viewBox="0 0 44 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10h32" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/><path d="M10 10c0-3 2-5 4-5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M17 10c0-3-2-5-4-5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M20 10c0 3 2 5 4 5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><path d="M27 10c0 3-2 5-4 5" stroke="currentColor" stroke-width="1" stroke-linecap="round"/><circle cx="38" cy="10" r="2.6" stroke="currentColor" stroke-width="1"/><circle cx="38" cy="10" r="1" fill="currentColor"/></svg>Find Us</p>
         <h2>Currently out and about the Waikato.</h2>
-        <p>More often than not, you'll catch the pack before you catch the potions — we set up our travelling apothecary at market days around the Waikato, with a table of treats, a basket of samples, and at least one hound underfoot. No storefront to wander into just yet, but the online cabinet opens with our new-year treat launch — follow along on Facebook, and watch this space for market dates.</p>
+        <p>More often than not, you'll catch the pack before you catch the potions — we set up our travelling apothecary at market days around the Waikato, with a table of treats, a basket of samples, and at least one hound underfoot. No storefront to wander into just yet, but the online cabinet opens with our new-year treat launch — follow along on Facebook and Instagram, and watch this space for market dates.</p>
       </div>
 
       <div class="visit-grid">
@@ -848,14 +848,21 @@
           <span class="corner corner-bl"></span><span class="corner corner-br"></span>
           <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6"/></svg>
           <span class="label">Email</span>
-          <a href="mailto:PackandPotion@gmail.com">PackandPotion@gmail.com</a>
+          <a href="mailto:packandpotion@gmail.com">packandpotion@gmail.com</a>
         </div>
         <div class="visit-card bracketed">
           <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
           <span class="corner corner-bl"></span><span class="corner corner-br"></span>
           <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="4" width="16" height="16" rx="4" stroke="currentColor" stroke-width="1.6"/><path d="M14 9h-1.5A1.5 1.5 0 0 0 11 10.5V12H9.5v2H11v5h2v-5h1.6l.4-2H13v-1.2c0-.3.2-.5.5-.5H15V9Z" fill="currentColor"/></svg>
           <span class="label">Facebook</span>
-          <a href="https://www.facebook.com/profile.php?id=61593690245499" target="_blank" rel="noopener">Pack and Potion</a>
+          <a href="https://www.facebook.com/packandpotion" target="_blank" rel="noopener">Pack and Potion</a>
+        </div>
+        <div class="visit-card bracketed">
+          <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+          <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg>
+          <span class="label">Instagram</span>
+          <a href="https://www.instagram.com/packandpotion/" target="_blank" rel="noopener">@packandpotion</a>
         </div>
       </div>
 
@@ -890,6 +897,6 @@
   <div class="wrap">
     <span>© 2026 Pack and Potion — Waikato, New Zealand</span>
     <span class="credit">Site by <strong>CodeViolet</strong></span>
-    <a href="https://www.facebook.com/profile.php?id=61593690245499" target="_blank" rel="noopener">Facebook ↗</a>
+    <span><a href="https://www.facebook.com/packandpotion" target="_blank" rel="noopener">Facebook ↗</a> · <a href="https://www.instagram.com/packandpotion/" target="_blank" rel="noopener">Instagram ↗</a></span>
   </div>
 </footer>
