@@ -312,6 +312,10 @@
     font-size: 1.12rem; color: var(--gold-deep); margin-top: 4px;
   }
   .coming-soon-strip { margin-top: 30px; }
+  .treat-labels { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 18px; margin-top: 16px; }
+  .treat-label { margin: 0; text-align: center; }
+  .treat-label img { width: 100%; height: auto; border-radius: 10px; box-shadow: 0 6px 18px rgba(46,35,56,0.18); }
+  .treat-label figcaption { margin-top: 8px; font-family: "Cormorant Garamond", serif; font-weight: 600; color: var(--ink); }
   .tag-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
   .tag-light {
     font-family: "Cormorant Garamond", serif;
@@ -568,15 +572,12 @@
 
       <div class="coming-soon-strip">
         <p class="eyebrow">Coming in the new year</p>
-        <div class="tag-row">
-          <span class="tag-light">Apple Oat Biscuits</span>
-          <span class="tag-light">Pumpkin Bliss Balls</span>
-          <span class="tag-light">Kumara Bliss Balls</span>
-          <span class="tag-light">Blueberry Bliss Balls</span>
-          <span class="tag-light">Cheesey Bliss Balls</span>
-          <span class="tag-light">Cheesey Oat Biscuits</span>
-          <span class="tag-light">Blueberry Oat Biscuits</span>
-          <span class="tag-light">...and more brewing in the cauldron</span>
+        <div class="treat-labels">
+          <figure class="treat-label"><img src="images/treat-carlas-cookies.webp" width="480" height="643" loading="lazy" alt="Pack and Potion label for Carla’s Cookies, with an illustrated portrait of the dog it is named after"><figcaption>Carla’s Cookies</figcaption></figure>
+          <figure class="treat-label"><img src="images/treat-lylahs-wildberry-whimsy.webp" width="480" height="643" loading="lazy" alt="Pack and Potion label for Lylah’s Wildberry Whimsy, with an illustrated portrait of the dog it is named after"><figcaption>Lylah’s Wildberry Whimsy</figcaption></figure>
+          <figure class="treat-label"><img src="images/treat-cruzs-crumbly-charms.webp" width="480" height="643" loading="lazy" alt="Pack and Potion label for Cruz’s Crumbly Charms, with an illustrated portrait of the dog it is named after"><figcaption>Cruz’s Crumbly Charms</figcaption></figure>
+          <figure class="treat-label"><img src="images/treat-peppas-dreamy-dognuts.webp" width="480" height="643" loading="lazy" alt="Pack and Potion label for Peppa’s Dreamy Dognuts, with an illustrated portrait of the dog it is named after"><figcaption>Peppa’s Dreamy Dognuts</figcaption></figure>
+          <figure class="treat-label"><img src="images/treat-koas-golden-ginger-charms.webp" width="480" height="643" loading="lazy" alt="Pack and Potion label for Koa’s Golden Ginger Charms, with an illustrated portrait of the dog it is named after"><figcaption>Koa’s Golden Ginger Charms</figcaption></figure>
         </div>
       </div>
 
