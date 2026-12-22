@@ -1,12 +1,6 @@
 // Single source of truth for what can be bought. Prices are in NZD cents.
 // The browser only sends { sku, qty }; every price is looked up here.
 const CATALOG = {
-  'hh-shampoo':        { name: 'Honeycomb Hound Shampoo (200ml)', cents: 2000 },
-  'hh-conditioner':    { name: 'Honeycomb Hound Conditioner (200ml)', cents: 2000 },
-  'hh-spritz':         { name: 'Honeycomb Hound Coat Spritz (100ml)', cents: 1000 },
-  'paw-petite':        { name: 'Petite Paw Balm (5g)', cents: 500 },
-  'paw-prodigious':    { name: 'Tremendous Trotters Paw Balm (60g)', cents: 2000 },
-  'witch-please':      { name: 'Witch Please Spritz (100ml)', cents: 1000 },
   'apple-oat-1':       { name: 'Apple Oat Biscuit (single)', cents: 120 },
   'apple-oat-5':       { name: 'Apple Oat Biscuits (5-pack)', cents: 500 },
   'pumpkin-small-1':   { name: 'Pumpkin Bliss Ball, small (single)', cents: 200 },

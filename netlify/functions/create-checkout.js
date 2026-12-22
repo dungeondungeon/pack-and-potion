@@ -40,8 +40,12 @@ function buildSessionParams(items, origin) {
   return p;
 }
 
+// Ordering is paused until the new-year treat launch. Set to true to reopen checkout.
+const ORDERING_OPEN = false;
+
 exports.handler = async (event) => {
   if (event.httpMethod !== 'POST') return json(405, { error: 'Method not allowed.' });
+  if (!ORDERING_OPEN) return json(503, { error: 'Online ordering opens with our new-year treat launch.' });
 
   const key = process.env.STRIPE_SECRET_KEY;
   if (!key) return json(500, { error: 'Checkout is not configured yet.' });
